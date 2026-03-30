@@ -1,0 +1,11 @@
+{
+  "id": "nust-admissions",
+  "name": "NUST Admissions Assistant",
+  "description": "Offline RAG tool for NUST admissions questions",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@nust/nust-admissions",
+  "version": "1.0.0",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.49",
+    "openclaw": "^2026.3.28"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}

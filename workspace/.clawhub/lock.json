@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "discord": {
+      "version": "1.0.1",
+      "installedAt": 1773428529441
+    },
+    "free-ride": {
+      "version": "1.0.5",
+      "installedAt": 1774362249328
+    }
+  }
+}
